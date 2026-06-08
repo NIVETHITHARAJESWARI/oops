@@ -1,0 +1,10 @@
+package mythread;
+
+public class Mythread {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}
